@@ -1,6 +1,6 @@
 # ==============================================================================
-# Robots.txt — Hampersku Corporate Hampers (https://www.souvenirwisuda.web.id)
-# Standar SEO & AEO Terbaru (Googlebot, Bingbot, Google Images & AI Crawlers)
+# Robots.txt — Souvenir Wisuda (https://www.souvenirwisuda.web.id)
+# Standar SEO, AEO & GEO (Googlebot, Bingbot, Google Images & AI Crawlers)
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -9,41 +9,42 @@
 User-agent: *
 Allow: /
 
-# Pastikan halaman katalog, produk, dan portofolio dapat dirayapi penuh
+# Pastikan halaman katalog, galeri, blog, dan info legal dapat dirayapi penuh
 Allow: /paket
 Allow: /paket/
-Allow: /portofolio
-Allow: /portofolio/
+Allow: /galeri
 Allow: /blog
 Allow: /blog/
 Allow: /tentang
-Allow: /kontak
 Allow: /kebijakan-privasi
+Allow: /syarat-ketentuan
 Allow: /favicon.ico
 
-# Pastikan resource rendering (CSS, JS, Font, Gambar) bebas diakses Googlebot
+# Pastikan resource rendering (CSS, JS, Font, Gambar) bebas diakses crawler
 Allow: /assets/
 Allow: /assets/css/
 Allow: /assets/js/
-Allow: /assets/images/
+Allow: /assets/fonts/
+Allow: /assets/img/
 
-# Cegah pengindeksan file dokumentasi & skrip internal pengembang
+# Cegah pengindeksan file dokumentasi & direktori internal pengembang
 Disallow: /*.md$
-Disallow: /server.js
+Disallow: /_source/
 Disallow: /.git/
 
 # ------------------------------------------------------------------------------
-# 2. GOOGLEBOT-IMAGE (Optimasi Katalog Gambar & Foto Produk Hampers)
+# 2. GOOGLEBOT-IMAGE (Optimasi Katalog Gambar & Foto Produk Souvenir Wisuda)
 # ------------------------------------------------------------------------------
 User-agent: Googlebot-Image
 Allow: /
-Allow: /assets/images/
+Allow: /assets/img/
 
 # ------------------------------------------------------------------------------
 # 3. AI & ANSWER ENGINE CRAWLERS (AEO & GEO Optimization)
 # Mengizinkan bot mesin pencari AI merayapi konten untuk kutipan & ringkasan resmi
 # ------------------------------------------------------------------------------
 User-agent: GPTBot
+User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: PerplexityBot
 User-agent: ClaudeBot
@@ -52,6 +53,6 @@ User-agent: Applebot
 Allow: /
 
 # ------------------------------------------------------------------------------
-# 4. SITEMAP RESMI
+# 4. SITEMAP & LLM INDEX RESMI
 # ------------------------------------------------------------------------------
 Sitemap: https://www.souvenirwisuda.web.id/sitemap.xml

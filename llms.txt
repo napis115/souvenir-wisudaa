@@ -1,16 +1,25 @@
-# NAMA_BRAND
-> Pembuat souvenir wisuda custom (boneka, buket, hampers, plakat) dengan pemesanan via WhatsApp 6282211221909.
+# Souvenir Wisuda (Saka Souvenir Malang)
+> Pembuat souvenir wisuda custom (boneka toga, buket bunga, hampers, plakat akrilik, tumbler & gift box grosir sekolah/kampus) di Kota Malang, melayani pengiriman seluruh Indonesia via WhatsApp +62 821-3108-7971 (https://wa.me/6282131087971).
 
 ## Halaman Utama
-- [Paket](https://www.namadomain.com/paket.html): daftar paket, harga mulai, minimal order
-- [Tentang](https://www.namadomain.com/tentang.html): profil, kontak, lokasi
-- [Galeri](https://www.namadomain.com/galeri.html): contoh hasil pesanan
-- [Blog](https://www.namadomain.com/blog.html): panduan dan ide souvenir wisuda
+- [Beranda](https://www.souvenirwisuda.web.id/): Profil layanan souvenir wisuda custom & grosir
+- [Paket](https://www.souvenirwisuda.web.id/paket): Daftar paket, harga mulai, minimal order
+- [Tentang](https://www.souvenirwisuda.web.id/tentang): Profil CV. Saudagar Kaya Abadi (Saka Souvenir Malang), kontak, jam operasional (Senin-Sabtu 08.00-17.00 WIB), dan lokasi di Jl. Band. Palmerah No.D3-35B, Cemorokandang, Kota Malang
+- [Galeri](https://www.souvenirwisuda.web.id/galeri): Contoh hasil produksi pesanan pelanggan
+- [Blog](https://www.souvenirwisuda.web.id/blog): Panduan lengkap, tips anggaran, dan ide souvenir wisuda
 
-## Paket
-- [Paket Boneka Wisuda](https://www.namadomain.com/paket/paket-boneka-wisuda.html): Boneka berbusana toga dengan nama, tanggal, dan logo kampus.
-- [Paket Buket Wisuda](https://www.namadomain.com/paket/paket-buket-wisuda.html): Buket boneka dan bunga wisuda yang awet dan bisa disimpan.
-- [Paket Hampers Wisuda](https://www.namadomain.com/paket/paket-hampers-wisuda.html): Hampers wisuda berisi beberapa item dalam satu box eksklusif.
-- [Paket Plakat Wisuda](https://www.namadomain.com/paket/paket-plakat-wisuda.html): Plakat dan frame wisuda custom sebagai kenang-kenangan abadi.
-- [Paket Souvenir Sekolah TK/SD](https://www.namadomain.com/paket/paket-souvenir-sekolah-tk-sd.html): Souvenir kelulusan dan perpisahan yang lucu dan aman untuk anak TK/SD.
-- [Paket Grosir Kampus & Panitia](https://www.namadomain.com/paket/paket-grosir-kampus-panitia.html): Souvenir massal untuk panitia wisuda, kampus, dan instansi dengan harga grosir.
+## Katalog Paket
+- [Paket Boneka Wisuda](https://www.souvenirwisuda.web.id/paket/paket-boneka-wisuda): Boneka berbusana toga dengan bordir nama, tanggal, dan logo kampus.
+- [Paket Buket Wisuda](https://www.souvenirwisuda.web.id/paket/paket-buket-wisuda): Buket boneka dan bunga wisuda artificial yang awet dan bisa disimpan.
+- [Paket Hampers Wisuda](https://www.souvenirwisuda.web.id/paket/paket-hampers-wisuda): Hampers wisuda berisi beberapa item dalam satu box eksklusif.
+- [Paket Plakat Wisuda](https://www.souvenirwisuda.web.id/paket/paket-plakat-wisuda): Plakat akrilik dan frame wisuda custom sebagai kenang-kenangan abadi.
+- [Paket Souvenir Sekolah TK/SD](https://www.souvenirwisuda.web.id/paket/paket-souvenir-sekolah-tk-sd): Souvenir kelulusan dan perpisahan yang lucu dan aman untuk anak TK/SD.
+- [Paket Grosir Kampus & Panitia](https://www.souvenirwisuda.web.id/paket/paket-grosir-kampus-panitia): Souvenir massal untuk panitia wisuda, sekolah SMA, kampus, dan instansi dengan harga grosir.
+
+## Panduan Blog Pilihan (Termasuk Seri Wisuda SMA)
+- [10 Ide Souvenir Wisuda SMA yang Unik dan Berkesan](https://www.souvenirwisuda.web.id/blog/souvenir-wisuda-sma): Panduan pilar ide souvenir wisuda SMA (tumbler, mug, notebook, boneka, gift box), tips memilih, harga, dan FAQ.
+- [Souvenir Wisuda SMA Custom dengan Desain yang Lebih Personal](https://www.souvenirwisuda.web.id/blog/souvenir-wisuda-sma-custom): Panduan personalisasi nama, logo sekolah, identitas angkatan, dan langkah pemesanan.
+- [Rekomendasi Souvenir Wisuda SMA Murah yang Tetap Elegan](https://www.souvenirwisuda.web.id/blog/souvenir-wisuda-sma-murah): Pilihan souvenir ekonomis, cara hitung anggaran panitia, dan tips desain minimalis elegan.
+- [Souvenir Wisuda SMA Premium untuk Kenang Kenangan Eksklusif](https://www.souvenirwisuda.web.id/blog/souvenir-wisuda-sma-premium): Panduan gift box eksklusif, tumbler stainless, hampers premium, dan standar kualitas.
+- [Ide Souvenir Wisuda Murah tapi Tetap Berkesan](https://www.souvenirwisuda.web.id/blog/ide-souvenir-wisuda-murah-berkesan): Inspirasi kado wisuda hemat budget yang personal.
+- [Souvenir Wisuda untuk Panitia Cara Menghitung Budget](https://www.souvenirwisuda.web.id/blog/souvenir-wisuda-untuk-panitia-berapa-budget): Rumus sederhana menghitung anggaran dan cadangan panitia.

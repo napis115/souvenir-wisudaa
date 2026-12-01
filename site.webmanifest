@@ -2,7 +2,7 @@
   "name": "Souvenir Wisuda",
   "short_name": "Souvenir Wisuda",
   "lang": "id",
-  "start_url": "/index.html",
+  "start_url": "/",
   "display": "browser",
   "background_color": "#FFFFFF",
   "theme_color": "#0284C7",
@@ -15,7 +15,7 @@
     {
       "src": "/assets/img/logo.png",
       "sizes": "512x512",
-      "type": "image/webp"
+      "type": "image/png"
     }
   ]
 }

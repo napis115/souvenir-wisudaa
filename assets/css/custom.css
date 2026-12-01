@@ -1315,3 +1315,50 @@ article.blog-item img {
 article.blog-item:hover img {
   transform: scale(1.03) !important;
 }
+
+/* Article Prose & AEO Answer Block Readability & Mobile Responsiveness */
+.prose {
+  font-size: 1.03rem;
+  line-height: 1.78;
+  color: var(--wd-text);
+  overflow-wrap: break-word;
+}
+.prose h2 {
+  margin-top: 2.15rem;
+  margin-bottom: 0.85rem;
+  font-size: clamp(1.4rem, 2vw + 0.8rem, 1.85rem);
+}
+.prose h3 {
+  margin-top: 1.55rem;
+  margin-bottom: 0.6rem;
+  font-size: clamp(1.15rem, 1.2vw + 0.8rem, 1.4rem);
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.35rem;
+  margin-bottom: 1.15rem;
+}
+.prose li {
+  margin-bottom: 0.4rem;
+}
+.prose figure img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.prose .tldr,
+.answer-block-box {
+  background: #F0F7FF;
+  border: 1px solid #BAE6FD;
+  border-left: 4px solid var(--wd-blue);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+}
+@media (max-width: 575.98px) {
+  .prose {
+    font-size: 0.98rem;
+  }
+  .section {
+    padding-block: 3rem;
+  }
+}
