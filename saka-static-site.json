@@ -1,0 +1,8 @@
+{
+  "domain": "souvenirwisuda.web.id",
+  "name": "Souvenir Wisuda",
+  "products": "paket",
+  "catalog": "paket.html",
+  "blog": "blog.html",
+  "stylesheet": "/assets/css/custom.css"
+}

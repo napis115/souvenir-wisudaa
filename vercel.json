@@ -1,4 +1,6 @@
 {
+  "buildCommand": "node scripts/saka-static-content.cjs",
+  "outputDirectory": "saka-dist",
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
@@ -14,4 +16,3 @@
     }
   ]
 }
-
