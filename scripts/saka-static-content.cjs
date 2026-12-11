@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { renderArticleLinks } = require('./saka-article-links.cjs');
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -31,7 +32,9 @@ function renderItem(root, site, type, slug, item) {
   const url = `/${folder}/${slug}`;
   const canonical = `https://${site.domain}${url}`;
   const card = `<article class="saka-card">${image}<h3><a href="${url}">${escape(title)}</a></h3><p>${escape(summary)}</p>${price}</article>`;
-  const page = `<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(item.meta_title || title)} | ${escape(site.name)}</title><meta name="description" content="${escape(item.meta_description || summary || title)}"><link rel="canonical" href="${canonical}"><link rel="stylesheet" href="${escape(site.stylesheet)}"><style>${styles}</style></head><body><main class="saka-content"><nav aria-label="Navigasi"><a href="/">Beranda</a> · <a href="/${site.products}">Katalog</a> · <a href="/blog">Blog</a></nav><h1>${escape(title)}</h1>${image}${price}<div class="saka-body">${escape(product ? item.description : item.content)}</div></main></body></html>`;
+  const { body, related } = product ? { body: escape(item.description), related: '' }
+    : renderArticleLinks(item.content, item.internal_links, site.domain, escape);
+  const page = `<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(item.meta_title || title)} | ${escape(site.name)}</title><meta name="description" content="${escape(item.meta_description || summary || title)}"><link rel="canonical" href="${canonical}"><link rel="stylesheet" href="${escape(site.stylesheet)}"><style>${styles}</style></head><body><main class="saka-content"><nav aria-label="Navigasi"><a href="/">Beranda</a> · <a href="/${site.products}">Katalog</a> · <a href="/blog">Blog</a></nav><h1>${escape(title)}</h1>${image}${price}<div class="saka-body">${body}</div>${related}</main></body></html>`;
   return { relative, canonical, card, page };
 }
 
