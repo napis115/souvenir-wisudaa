@@ -13,6 +13,86 @@
       "source": "/index",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/blog/paket-atribut-wisuda-custom-dengan-format-data-nama-souvenir-wisuda-yang-rapi-dan-lengkap",
+      "destination": "/blog/paket-atribut-wisuda-custom-panitia-sekolah-kampus",
+      "permanent": true
+    },
+    {
+      "source": "/blog/paket-atribut-wisuda-custom-dengan-format-data-nama-souvenir-wisuda-yang-rapi-dan-lengkap.html",
+      "destination": "/blog/paket-atribut-wisuda-custom-panitia-sekolah-kampus",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contoh-format-excel-paket-atribut-wisuda-custom-dan-data-nama-souvenir-wisuda",
+      "destination": "/blog/cara-memilih-medali-wisuda-custom-sekolah-kampus",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contoh-format-excel-paket-atribut-wisuda-custom-dan-data-nama-souvenir-wisuda.html",
+      "destination": "/blog/cara-memilih-medali-wisuda-custom-sekolah-kampus",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cara-mengirim-data-nama-paket-atribut-wisuda-custom-ke-vendor-souvenir-agar-tidak-salah-cetak",
+      "destination": "/blog/panduan-memilih-samir-wisuda-custom-identitas-sekolah",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cara-mengirim-data-nama-paket-atribut-wisuda-custom-ke-vendor-souvenir-agar-tidak-salah-cetak.html",
+      "destination": "/blog/panduan-memilih-samir-wisuda-custom-identitas-sekolah",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tips-menulis-nama-dan-gelar-pada-paket-atribut-wisuda-custom-agar-tidak-salah-cetak",
+      "destination": "/blog/cara-menyesuaikan-map-ijazah-paket-atribut-wisuda",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tips-menulis-nama-dan-gelar-pada-paket-atribut-wisuda-custom-agar-tidak-salah-cetak.html",
+      "destination": "/blog/cara-menyesuaikan-map-ijazah-paket-atribut-wisuda",
+      "permanent": true
+    },
+    {
+      "source": "/blog/10-ide-souvenir-wisuda-unik-2027",
+      "destination": "/blog/panduan-memilih-souvenir-wisuda-tahfidz",
+      "permanent": true
+    },
+    {
+      "source": "/blog/10-ide-souvenir-wisuda-unik-2027.html",
+      "destination": "/blog/panduan-memilih-souvenir-wisuda-tahfidz",
+      "permanent": true
+    },
+    {
+      "source": "/blog/souvenir-wisuda-custom-personal",
+      "destination": "/blog/ide-souvenir-wisuda-tahfidz-bermanfaat-santri",
+      "permanent": true
+    },
+    {
+      "source": "/blog/souvenir-wisuda-custom-personal.html",
+      "destination": "/blog/ide-souvenir-wisuda-tahfidz-bermanfaat-santri",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rekomendasi-souvenir-wisuda-murah-elegan",
+      "destination": "/blog/cara-menyiapkan-plakat-wisuda-tahfidz-nama-santri",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rekomendasi-souvenir-wisuda-murah-elegan.html",
+      "destination": "/blog/cara-menyiapkan-plakat-wisuda-tahfidz-nama-santri",
+      "permanent": true
+    },
+    {
+      "source": "/blog/souvenir-wisuda-premium-eksklusif",
+      "destination": "/blog/cara-menghitung-anggaran-souvenir-wisuda-tahfidz-panitia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/souvenir-wisuda-premium-eksklusif.html",
+      "destination": "/blog/cara-menghitung-anggaran-souvenir-wisuda-tahfidz-panitia",
+      "permanent": true
     }
   ]
 }

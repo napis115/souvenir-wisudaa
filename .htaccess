@@ -6,6 +6,16 @@
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(index|index\.html)[\s?] [NC]
   RewriteRule ^(index|index\.html)?$ / [R=301,L]
 
+  # 1b. Permanent 301 redirects for migrated Paket Atribut & Tahfidz blog URLs
+  RewriteRule ^blog/paket-atribut-wisuda-custom-dengan-format-data-nama-souvenir-wisuda-yang-rapi-dan-lengkap(?:\.html)?$ /blog/paket-atribut-wisuda-custom-panitia-sekolah-kampus [R=301,L]
+  RewriteRule ^blog/contoh-format-excel-paket-atribut-wisuda-custom-dan-data-nama-souvenir-wisuda(?:\.html)?$ /blog/cara-memilih-medali-wisuda-custom-sekolah-kampus [R=301,L]
+  RewriteRule ^blog/cara-mengirim-data-nama-paket-atribut-wisuda-custom-ke-vendor-souvenir-agar-tidak-salah-cetak(?:\.html)?$ /blog/panduan-memilih-samir-wisuda-custom-identitas-sekolah [R=301,L]
+  RewriteRule ^blog/tips-menulis-nama-dan-gelar-pada-paket-atribut-wisuda-custom-agar-tidak-salah-cetak(?:\.html)?$ /blog/cara-menyesuaikan-map-ijazah-paket-atribut-wisuda [R=301,L]
+  RewriteRule ^blog/10-ide-souvenir-wisuda-unik-2027(?:\.html)?$ /blog/panduan-memilih-souvenir-wisuda-tahfidz [R=301,L]
+  RewriteRule ^blog/souvenir-wisuda-custom-personal(?:\.html)?$ /blog/ide-souvenir-wisuda-tahfidz-bermanfaat-santri [R=301,L]
+  RewriteRule ^blog/rekomendasi-souvenir-wisuda-murah-elegan(?:\.html)?$ /blog/cara-menyiapkan-plakat-wisuda-tahfidz-nama-santri [R=301,L]
+  RewriteRule ^blog/souvenir-wisuda-premium-eksklusif(?:\.html)?$ /blog/cara-menghitung-anggaran-souvenir-wisuda-tahfidz-panitia [R=301,L]
+
   # 2. Redirect *.html to clean URL (strip .html)
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^.]+)\.html[\s?] [NC]
   RewriteRule ^([^.]+)\.html$ /$1 [R=301,L]
