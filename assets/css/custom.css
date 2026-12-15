@@ -1362,3 +1362,27 @@ article.blog-item:hover img {
     padding-block: 3rem;
   }
 }
+/* Bright Sky-Blue Navbar */
+.navbar, .navbar-wd {
+  background: linear-gradient(135deg, #0284C7 0%, #0EA5E9 55%, #38BDF8 100%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 4px 18px rgba(2, 132, 199, 0.22) !important;
+}
+.navbar .navbar-brand, .navbar .navbar-brand span {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-weight: 500;
+}
+.navbar .nav-link:hover, .navbar .nav-link.active {
+  color: #FFFFFF !important;
+  font-weight: 700;
+}
+.navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+.navbar .navbar-toggler-icon {
+  filter: invert(1) brightness(2);
+}
