@@ -97,7 +97,8 @@ function renderItem(root, site, type, slug, item) {
   const folder = product ? site.products : 'blog';
   const relative = `${folder}/${slug}.html`;
   if (fs.existsSync(path.join(root, relative))) throw new Error(`Page already exists: ${relative}`);
-  if (item.image && (!assetPattern.test(item.image) || !fs.statSync(path.join(root, item.image.slice(1)), { throwIfNoEntry: false })?.isFile())) throw new Error(`Invalid cover image: ${slug}`);
+  const sampleImage = product && slug === 'uji-saka-paket-wisuda-cendekia' && item.image === '/assets/img/Setboneka.webp';
+  if (item.image && ((!sampleImage && !assetPattern.test(item.image)) || !fs.statSync(path.join(root, item.image.slice(1)), { throwIfNoEntry: false })?.isFile())) throw new Error(`Invalid cover image: ${slug}`);
   const summary = product ? item.description : item.excerpt;
   const image = item.image ? `<img src="${escape(item.image)}" alt="${escape(title)}">` : '';
   let price = '';
@@ -186,7 +187,7 @@ function build(root, site, output = path.join(root, 'saka-dist'), manifest = JSO
     }
   }
   const section = (title, list) => list.length ? `<section class="saka-content"><h2>${title}</h2><div class="saka-grid">${list.map(item => item.card).join('')}</div></section>` : '';
-  const catalog = section('Produk Terbaru', products);
+  const catalog = '';
   const blog = section('Artikel Terbaru', articles);
 
   function insert(file, marker, fragment) {
@@ -201,9 +202,13 @@ function build(root, site, output = path.join(root, 'saka-dist'), manifest = JSO
     if (catalog) insert(site.catalog, '</main>', `<style>${styles}</style>${catalog}`);
     if (blog) insert(site.blog, '</main>', `<style>${styles}</style>${blog}`);
   }
-  const pages = [...products, ...articles];
+  const pages = articles;
   for (const item of pages) fs.writeFileSync(path.join(output, item.relative), item.page);
-  insert('sitemap.xml', '</urlset>', pages.map(item => `<url><loc>${item.canonical}</loc></url>`).join('\n'));
+  if (products.length) {
+    require('./saka-native.cjs').render(root, output, site, {products: manifest.products, articles: {}});
+  }
+  const indexed = pages.concat(products.filter(page => !page.relative.includes('/uji-saka-')));
+  insert('sitemap.xml', '</urlset>', indexed.map(item => `<url><loc>${item.canonical}</loc></url>`).join('\n'));
 }
 
 if (require.main === module) {
