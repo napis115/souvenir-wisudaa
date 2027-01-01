@@ -10,7 +10,7 @@
         },
         "uji-saka-291226-boneka-wisuda-mini": {
             "name": "Uji SAKA 291226 - Boneka Wisuda Mini",
-            "description": "Entri pengujian katalog SAKA. Produk ini tidak tersedia untuk pemesanan.",
+            "description": "Pengujian tambah dan edit produk melalui dashboard SAKA. Produk ini tidak tersedia untuk pemesanan.",
             "category": "Boneka Wisuda"
         }
     },
