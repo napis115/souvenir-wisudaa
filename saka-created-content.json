@@ -1,13 +1,18 @@
 {
-  "version": 1,
-  "products": {
-    "uji-saka-paket-wisuda-cendekia": {
-      "name": "[Uji SAKA] Paket Wisuda Cendekia",
-      "description": "Produk uji coba. Harga simulasi. Tidak dijual.\n\nTiga boneka beruang bertoga dalam kotak hadiah biru. Kenang-kenangan untuk merayakan hari kelulusan bersama sahabat.",
-      "category": "Boneka",
-      "public_price": 145000,
-      "image": "/assets/img/Setboneka.webp"
-    }
-  },
-  "articles": {}
+    "version": 1,
+    "products": {
+        "uji-saka-paket-wisuda-cendekia": {
+            "name": "[Uji SAKA] Paket Wisuda Cendekia",
+            "description": "Produk uji coba. Harga simulasi. Tidak dijual.\n\nTiga boneka beruang bertoga dalam kotak hadiah biru. Kenang-kenangan untuk merayakan hari kelulusan bersama sahabat.",
+            "category": "Boneka",
+            "public_price": 145000,
+            "image": "/assets/img/Setboneka.webp"
+        },
+        "uji-saka-291226-boneka-wisuda-mini": {
+            "name": "Uji SAKA 291226 - Boneka Wisuda Mini",
+            "description": "Entri pengujian katalog SAKA. Produk ini tidak tersedia untuk pemesanan.",
+            "category": "Boneka Wisuda"
+        }
+    },
+    "articles": {}
 }
